@@ -1,6 +1,6 @@
 # gnn-from-scratch
 
-**Maths notes for machine learning: [math-for-ml](https://github.com/mihirrchaubey/math-for-ml)** (just started)
+**Maths notes for machine learning: [math-for-ml](https://github.com/mihirrchaubey/math-for-ml)** 
 
 Graph neural networks built from basic matrix and tensor operations, with the maths
 worked out in notes and checked by tests.
