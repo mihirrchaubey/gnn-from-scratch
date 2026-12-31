@@ -1,5 +1,7 @@
 # gnn-from-scratch
 
+**Maths notes for machine learning: [math-for-ml](https://github.com/mihirrchaubey/math-for-ml)** (just started)
+
 Graph neural networks built from basic matrix and tensor operations, with the maths
 worked out in notes and checked by tests.
 
@@ -45,10 +47,6 @@ the numbers can be checked by hand.
 | [07](mathematics/07_gat_derivation.md) | GAT and attention weights |
 | [08](mathematics/08_mpnn_derivation.md) | message passing, with GCN, GraphSAGE and GAT as special cases |
 | [09](mathematics/09_backpropagation.md) | backpropagation through a GCN |
-
-My notes on the wider maths behind machine learning are in a separate repo,
-[math-for-ml](https://github.com/mihirrchaubey/math-for-ml). It has just been started and
-the contents will be added over time.
 
 ## Tests
 
