@@ -66,7 +66,8 @@ M = [ 0  2 ]     Z = H + 2 M = [ 1  4 ]
 
 Each message says how much larger the neighbour is, feature by feature. It depends
 on both ends of the edge together. GCN and GraphSAGE cannot send a message like this
-in one layer, because theirs contain only the sender's features times a fixed number.
+in one layer, because theirs use only the sender's features, and the receiver's
+features are not part of the message.
 
 ## The other layers as special cases
 
