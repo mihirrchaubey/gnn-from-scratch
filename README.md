@@ -6,7 +6,7 @@
 ## Experiments
 **Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in [gnn-from-scratch](https://github.com/mihirrchaubey/gnn-from-scratch)**
 
-
+## Graphs
 Graph neural networks built from basic matrix and tensor operations, with the maths
 worked out in notes and checked by tests.
 
