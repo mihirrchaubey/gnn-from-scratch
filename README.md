@@ -4,7 +4,7 @@
 **Computer Vision basic concepts reimplemented [ComputerVision](https://github.com/mihirrchaubey/ComputerVision)** 
 
 ## Experiments
-**Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in [gnn-from-scratch](https://github.com/mihirrchaubey/when-do-gnns-help)**
+**Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in [when-do-gnns-help](https://github.com/mihirrchaubey/when-do-gnns-help)**
 
 ## Graphs
 Graph neural networks built from basic matrix and tensor operations, with the maths
