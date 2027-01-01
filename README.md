@@ -3,6 +3,10 @@
 **Note:Maths notes for machine learning: [math-for-ml](https://github.com/mihirrchaubey/math-for-ml)** 
 **Computer Vision basic concepts reimplemented [ComputerVision](https://github.com/mihirrchaubey/ComputerVision)** 
 
+## Experiments
+**Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in [gnn-from-scratch](https://github.com/mihirrchaubey/gnn-from-scratch)**
+
+
 Graph neural networks built from basic matrix and tensor operations, with the maths
 worked out in notes and checked by tests.
 
@@ -81,5 +85,3 @@ python -m pytest
 - Velickovic et al. (2018), [Graph Attention Networks](https://arxiv.org/abs/1710.10903)
 - Gilmer et al. (2017), [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212)
 
-##Experiments
-**Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in [gnn-from-scratch](https://github.com/mihirrchaubey/gnn-from-scratch)**
