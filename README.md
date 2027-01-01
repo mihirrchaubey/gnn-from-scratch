@@ -80,3 +80,6 @@ python -m pytest
 - Hamilton, Ying and Leskovec (2017), [Inductive Representation Learning on Large Graphs](https://arxiv.org/abs/1706.02216)
 - Velickovic et al. (2018), [Graph Attention Networks](https://arxiv.org/abs/1710.10903)
 - Gilmer et al. (2017), [Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212)
+
+##Experiments
+**Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in [gnn-from-scratch](https://github.com/mihirrchaubey/gnn-from-scratch)**
